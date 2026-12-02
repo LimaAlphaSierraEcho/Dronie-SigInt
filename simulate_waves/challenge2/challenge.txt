@@ -1,0 +1,3 @@
+Trouver le mot de passe wifi de ce réseau WEP.
+
+Solution : YXNkZXA=
