@@ -1,3 +1,7 @@
+"""
+python.exe .\terminate_flight.py tcp 127.0.0.1:5762 
+"""
+
 from pymavlink import mavutil
 import sys
 

@@ -1,0 +1,18 @@
+Un agent envoyé avec un HackRF a intercepté sur 868.1MHz un signal assez flagrant.
+
+Le signal a été isolé et placé dans "challenge1.cs8"
+
+
+
+Trouver :
+    - Le protocole utilisé
+    - Les données utiles
+    - Déterminer si des personnes sont compromises
+
+
+(Lire la doc avant de check les soluces)
+
+Help #1 : cHl0aG9uIHNvbHV0aW9uL2NvbnZlcnRlcl9jb21wbGV4NjQucHk=
+Help #2 : TG9uZyBSYW5nZQ==
+
+Solution : SE9URUwgREUgVklMTEUgUEFSSVM=
